@@ -29,6 +29,8 @@ flowchart TB
             api["API conventions<br/>api-foundation"]
             pg["Database utilities<br/>postgres-toolkit"]
             data["Data pipelines<br/>data-pipelines"]
+            redis["Distributed coordination<br/>redis-toolkit"]
+            document["Document generation<br/>document-engine"]
         end
         subgraph platform["Platform"]
             direction LR
@@ -81,5 +83,7 @@ Internal flows are documented with the component they describe:
 
 - [Document indexing and retrieval](../../libraries/knowledge-engine/README.md#how-it-works)
 - [Agent execution loop](../../libraries/agent-runtime/README.md#how-it-works)
+- [Distributed coordination](../../libraries/redis-toolkit/README.md#how-it-works)
+- [Document generation](../../libraries/document-engine/README.md#how-it-works)
 - [AWS deployment topology](../../infrastructure/terraform/README.md#topology)
 - [Bronze, silver and gold data flow](../../data/README.md#how-it-works)

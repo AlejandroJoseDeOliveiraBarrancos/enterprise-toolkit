@@ -20,6 +20,6 @@ Rules for AI assistants working in this repository. They are instructions, not t
 ## Always
 
 - Follow the [quality standards](../../docs/engineering/quality-standards.md) and the component's README.
-- Describe behavior with [BDD scenarios](../../bdd/README.md), not integration tests.
+- Describe behavior with [BDD scenarios](../../specifications/README.md), not integration tests.
 - Keep each fact in [one home](../../docs/README.md#where-each-kind-of-information-lives) and link to it.
 - Report what was not tested.

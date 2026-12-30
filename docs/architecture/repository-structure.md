@@ -10,7 +10,16 @@ enterprise-toolkit/
 │   ├── tool-registry/
 │   ├── api-foundation/
 │   ├── telemetry/
-│   └── postgres-toolkit/
+│   ├── postgres-toolkit/
+│   ├── redis-toolkit/
+│   │   ├── scripts/            Lua scripts
+│   │   └── adapters/
+│   └── document-engine/
+│       ├── filters/            Lua filters for Pandoc
+│       ├── latex/
+│       │   ├── classes/
+│       │   └── templates/
+│       └── renderers/
 │
 ├── data/                       data-pipelines toolkit
 │   ├── connectors/
@@ -37,7 +46,8 @@ enterprise-toolkit/
 │   └── financial-intelligence/
 │
 ├── benchmarks/                 Reproducible measurements
-├── bdd/                        Executable behavior scenarios
+├── specifications/             Executable behavior scenarios
+│   └── features/
 ├── agency/                     AI engineering team for this repository
 │   ├── skills/
 │   ├── guardrails/
@@ -54,7 +64,7 @@ Two component names differ from their folders: `data-pipelines` lives in `data/`
 ## Packaging rules
 
 - Python packages, Terraform modules and container images are versioned independently of one another.
-- LangGraph, Bedrock and other provider-specific dependencies are optional for packages that do not require them.
+- LangGraph, Bedrock, Redis, Pandoc, LaTeX and other provider-specific or system dependencies are optional for packages that do not require them.
 - Nothing under `libraries/`, `data/` or `infrastructure/` may import from `examples/` or `agency/`.
 
 ## Where new work goes
@@ -64,6 +74,6 @@ Two component names differ from their folders: `data-pipelines` lives in `data/`
 | A capability that several applications need | An existing package, or a new one under `libraries/` |
 | A business rule, schema or workflow | The consuming application |
 | Support for another provider | An adapter in the relevant library |
-| A behavior scenario, within one package or across several | `bdd/` |
+| A behavior scenario, within one package or across several | `specifications/features/` |
 | A skill, guardrail, hook, profile or eval for AI assistants | `agency/` |
 | A performance claim | `benchmarks/`, so that it can be reproduced |

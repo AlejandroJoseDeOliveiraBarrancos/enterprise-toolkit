@@ -2,7 +2,7 @@
 
 Recurring database reliability and performance patterns, extracted into reusable components.
 
-**Project 9** · Status: planned, not implemented · [Schedule](../../docs/roadmap/README.md)
+**Project 11** · Status: planned, not implemented · [Schedule](../../docs/roadmap/README.md)
 
 ## When to use it
 
@@ -42,6 +42,8 @@ An event may be delivered more than once after a crash, so its consumers must be
 - Transactional Outbox
 - Reliable background job claiming
 - Query performance benchmarking
+
+For short-lived coordination that does not need durable storage, see [`redis-toolkit`](../redis-toolkit/README.md).
 
 ## Acceptance criteria
 

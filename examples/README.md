@@ -2,13 +2,15 @@
 
 Three small applications that prove the toolkit is genuinely reusable, with minimal or no custom frontend development.
 
-**Project 12** · Status: planned, not implemented · [Schedule](../docs/roadmap/README.md)
+**Project 14** · Status: planned, not implemented · [Schedule](../docs/roadmap/README.md)
 
 | Application | Focus |
 |---|---|
 | [Healthcare](healthcare/README.md) | Document verification and healthcare payment intelligence |
 | [Factoring](factoring/README.md) | Invoice investigation and financing scenarios |
 | [Financial intelligence](financial-intelligence/README.md) | Financial analysis with evidence-backed reports |
+
+The reports each one can produce are listed in [`document-engine`](../libraries/document-engine/README.md#what-it-can-produce).
 
 Which components each application uses, and how reuse is measured, is recorded in [Reuse and adoption](../docs/adoption.md).
 

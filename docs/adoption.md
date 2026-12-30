@@ -4,7 +4,7 @@ Reuse is demonstrated by building three different applications on the same toolk
 
 ## Planned component reuse
 
-All components are proposed for use in all three applications. Nothing has been verified yet.
+Every component is proposed for all three applications, except where marked "To decide". Nothing has been verified yet.
 
 | Component | Healthcare | Factoring | Finance |
 |---|:---:|:---:|:---:|
@@ -17,6 +17,8 @@ All components are proposed for use in all three applications. Nothing has been 
 | Observability | Planned | Planned | Planned |
 | PostgreSQL | Planned | Planned | Planned |
 | AWS modules | Planned | Planned | Planned |
+| Document engine | Planned | Planned | Planned |
+| Redis toolkit | To decide | To decide | To decide |
 
 Change a cell to **Verified** only when the application runs on a released version of the component without modifying it.
 

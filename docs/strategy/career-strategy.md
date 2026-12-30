@@ -13,9 +13,9 @@ Do not wait until the whole toolkit is finished. Each milestone opens a set of o
 | Milestone | Capabilities to showcase | Target opportunities |
 |---|---|---|
 | Projects 1–4 | Production-style AI integration, evaluations, monitoring | AI Software Engineer, Senior Backend Engineer |
-| Projects 5–7 | RAG, MCP, persistent agent workflows | Applied AI Engineer, Agentic AI Engineer |
-| Projects 8–10 | Secure APIs, distributed systems, AWS, Terraform | Senior Backend, Cloud and Platform Engineer |
-| Projects 11–12 | Large-scale ingestion, business intelligence, cross-industry integrations | Forward Deployed Engineer, AI Solutions Engineer |
+| Projects 5–9 | RAG, MCP, persistent agent workflows, distributed coordination, document automation | Applied AI Engineer, Agentic AI Engineer |
+| Projects 10–12 | Secure APIs, distributed systems, AWS, Terraform | Senior Backend, Cloud and Platform Engineer |
+| Projects 13–14 | Large-scale ingestion, business intelligence, cross-industry integrations | Forward Deployed Engineer, AI Solutions Engineer |
 
 Projects 1–4 give an immediate advantage because they apply directly to existing AI integrations and document extraction workflows.
 
@@ -37,10 +37,25 @@ The original plan compared projects on **earnings**, **reuse** and **learning**,
 | 10 | API Foundation | High general reusability |
 | 11 | Release Foundation | Foundational |
 | Not ranked | Reference Applications | Critical for demonstrable value |
+| Not ranked | Redis Toolkit | High professional value |
+| Not ranked | Document Engine | High commercial reusability |
 
 This is a ranking of value, not a build order. For that, see the [roadmap](../roadmap/README.md).
 
-**AWS is a specific gap to close.** Current experience is in GCP, while many target vacancies focus on AWS. Project 10 addresses this directly.
+**AWS is a specific gap to close.** Current experience is in GCP, while many target vacancies focus on AWS. Project 12 addresses this directly.
+
+## Where differentiation comes from
+
+Lua and LaTeX alone are unlikely to increase earnings substantially. Their value comes from the problems they help to solve. The toolkit should demonstrate:
+
+- advanced concurrency management through Redis and Lua;
+- programmable document transformation and automated publishing;
+- reusable AI infrastructure with measurable quality;
+- executable business specifications;
+- reliable, observable distributed systems;
+- repeatable enterprise engineering standards.
+
+The most distinctive [combination](../vision.md#what-makes-it-distinctive) for this profile brings several of these together. The Document Engine is also useful straight away for commercial proposals, technical documentation and research publications.
 
 ## What to put on a CV
 

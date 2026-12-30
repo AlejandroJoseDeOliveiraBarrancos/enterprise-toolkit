@@ -12,6 +12,12 @@
 
 The original plan also mentions "other sources identified previously" for data pipelines without naming them. Add them here when they are confirmed.
 
+## Technical documentation
+
+- [Redis: scripting with Lua](https://redis.io/docs/latest/develop/programmability/eval-intro/)
+- [Redis: cluster specification](https://redis.io/docs/latest/operate/oss_and_stack/reference/cluster-spec/)
+- [Pandoc: Lua filters](https://pandoc.org/lua-filters.html)
+
 ## Illustrations from the original plan
 
 These third-party images accompanied the original plan as visual inspiration. They are linked rather than embedded because their licensing is unknown and the links may expire. The diagrams in this repository are original and do not depend on them.

@@ -18,6 +18,8 @@ These criteria apply to every library, in addition to the acceptance criteria in
 
 The Adoption criterion can only be met once the reference applications exist, so a package may be released before it is satisfied. See [completion, adoption and impact](../adoption.md#completion-adoption-and-impact).
 
+The techniques used to meet these criteria are described in [Engineering practices](engineering-practices.md).
+
 ## What these standards do not claim
 
 Meeting them does not make a package enterprise-ready. That would also require real operational adoption, support and security validation. Do not describe a package as enterprise-ready on the strength of this checklist.

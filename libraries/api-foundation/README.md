@@ -2,7 +2,7 @@
 
 Reduces repetitive backend setup across new Python services.
 
-**Project 8** · Status: planned, not implemented · [Schedule](../../docs/roadmap/README.md)
+**Project 10** · Status: planned, not implemented · [Schedule](../../docs/roadmap/README.md)
 
 ## When to use it
 
@@ -33,6 +33,8 @@ flowchart LR
 - Health and readiness endpoints
 - Pagination
 - Authentication extension points
+
+**Optional:** rate limiting shared between service instances, through [`redis-toolkit`](../redis-toolkit/README.md).
 
 ## Acceptance criteria
 

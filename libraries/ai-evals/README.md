@@ -38,6 +38,8 @@ flowchart LR
 - HTML or JSON evaluation reports
 - CI/CD quality gates
 
+**Optional:** PDF evaluation reports, through [`document-engine`](../document-engine/README.md).
+
 ## Acceptance criteria
 
 - [ ] At least four evaluator types are supported.

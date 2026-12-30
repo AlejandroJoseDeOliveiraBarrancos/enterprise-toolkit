@@ -2,7 +2,7 @@
 
 General-purpose components for ingesting, processing and validating large external enterprise datasets.
 
-**Project 11** · Status: planned, not implemented · [Schedule](../docs/roadmap/README.md)
+**Project 13** · Status: planned, not implemented · [Schedule](../docs/roadmap/README.md)
 
 ## When to use it
 
@@ -36,6 +36,10 @@ flowchart TB
     airflow["Airflow schedule"] -.-> connector
     airflow -.-> dbt
 ```
+
+**Optional:** temporary job claims shared between workers, through [`redis-toolkit`](../libraries/redis-toolkit/README.md).
+
+**After the MVP:** trusted Lua scripts that let an application configure behavior.
 
 ## Acceptance criteria
 

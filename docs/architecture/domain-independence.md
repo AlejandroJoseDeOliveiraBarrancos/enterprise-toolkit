@@ -12,6 +12,7 @@
 | Financial tool registration | Client-specific financing calculations |
 | Data ingestion | Source-specific field mappings |
 | RAG engine | Healthcare policies and contracts |
+| Document generation engine | Report content and company branding |
 | Audit logging | Client-specific retention requirements |
 | Authentication interfaces | Identity provider configuration |
 | Cloud infrastructure modules | Individual deployment configuration |

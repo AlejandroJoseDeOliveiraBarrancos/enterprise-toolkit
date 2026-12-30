@@ -4,4 +4,5 @@ Records of significant choices, including the alternatives and their trade-offs.
 
 | # | Decision | Status |
 |---:|---|---|
-| [0001](0001-build-order.md) | Build order and effort estimates | Accepted |
+| [0001](0001-build-order.md) | Build order and effort estimates | Amended by 0002 |
+| [0002](0002-coordination-documents-and-bdd.md) | Distributed coordination, document generation and BDD | Accepted |

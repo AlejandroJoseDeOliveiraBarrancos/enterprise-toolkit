@@ -2,7 +2,7 @@
 
 A reusable, domain-independent document ingestion and retrieval system for connecting LLMs to enterprise knowledge.
 
-**Project 5** · Status: planned, not implemented · [Schedule](../../docs/roadmap/README.md)
+**Project 6** · Status: planned, not implemented · [Schedule](../../docs/roadmap/README.md)
 
 ## When to use it
 
@@ -45,7 +45,7 @@ Access filters are part of the search itself, so a document that the caller may 
 - Metadata and authorization filters
 - Evidence references that attribute each result to its source
 
-**After the MVP:** HTML and JSON ingestion, and reranking. These belong to the component's overall scope but not to the project's MVP feature list.
+**After the MVP:** HTML and JSON ingestion, and reranking. Also programmable document transformations with Pandoc and Lua, and trusted Lua scripts that let an application configure behavior. These belong to the component's overall scope but not to the project's MVP feature list.
 
 ## Acceptance criteria
 

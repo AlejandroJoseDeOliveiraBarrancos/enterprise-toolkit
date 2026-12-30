@@ -1,6 +1,6 @@
 # 0001. Build order and effort estimates
 
-**Status:** accepted
+**Status:** amended by [0002](0002-coordination-documents-and-bdd.md), which adds two projects and renumbers later ones. Project numbers below are the original ones.
 
 ## Context
 
@@ -8,7 +8,25 @@ The plan was drafted twice. The first draft ordered ten components by strategic 
 
 ## Decision
 
-Follow the second plan. Its order and estimates are maintained in the [roadmap](../roadmap/README.md).
+Follow the second plan:
+
+| Order | Project | MVP effort |
+|---:|---|---:|
+| 1 | Repository and release foundation | 3–5 h |
+| 2 | AI Runtime | 7–10 h |
+| 3 | AI Evaluations | 8–12 h |
+| 4 | Telemetry | 5–8 h |
+| 5 | Knowledge Engine | 10–14 h |
+| 6 | Enterprise Tool Registry | 6–9 h |
+| 7 | Agent Runtime | 9–13 h |
+| 8 | API Foundation | 4–6 h |
+| 9 | PostgreSQL Toolkit | 6–9 h |
+| 10 | AWS Infrastructure | 10–14 h |
+| 11 | Data Pipeline Toolkit | 10–14 h |
+| 12 | Cross-industry Reference Applications | 8–12 h |
+| | **Total** | **86–126 h** |
+
+It was planned as 16 weeks at 6–8 hours per week. The current order and estimates are in the [roadmap](../roadmap/README.md).
 
 ## Alternative: the first draft
 

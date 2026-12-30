@@ -10,6 +10,7 @@
 | [Repository structure](architecture/repository-structure.md) | Where does each thing live, and how is it packaged? |
 | [Repository foundation](engineering/repository-foundation.md) | What tooling and release process do all packages share? (Project 1) |
 | [Quality standards](engineering/quality-standards.md) | What must every package satisfy? |
+| [Engineering practices](engineering/engineering-practices.md) | Which techniques show that the toolkit is correct and resilient? |
 | [Roadmap](roadmap/README.md) | What is built, in which order, and how long will it take? |
 | [Reuse and adoption](adoption.md) | How do we prove the components are reusable? |
 | [Showcase](showcase.md) | What will the public documentation portal contain? |
@@ -25,6 +26,7 @@ Every fact has one home. Other documents link to it instead of repeating it.
 |---|---|
 | Scope, technologies, capabilities and acceptance criteria of a component | That component's README |
 | Criteria shared by all packages | [Quality standards](engineering/quality-standards.md) |
+| Executable behavior scenarios | [Specifications](../specifications/README.md) |
 | Order, effort, phases, dependencies and project status | [Roadmap](roadmap/README.md) |
 | Which application uses which component | [Reuse and adoption](adoption.md) |
 | Business workflows | The READMEs under [examples](../examples/README.md) |
@@ -33,7 +35,7 @@ Every fact has one home. Other documents link to it instead of repeating it.
 
 ## Project specifications
 
-The roadmap has 12 projects. Each is specified in one place:
+The roadmap has 14 projects. Each is specified in one place:
 
 | # | Project | Specification |
 |---:|---|---|
@@ -41,11 +43,13 @@ The roadmap has 12 projects. Each is specified in one place:
 | 2 | AI Runtime | [libraries/ai-runtime](../libraries/ai-runtime/README.md) |
 | 3 | AI Evaluation Framework | [libraries/ai-evals](../libraries/ai-evals/README.md) |
 | 4 | Observability Toolkit | [libraries/telemetry](../libraries/telemetry/README.md) |
-| 5 | Knowledge Engine | [libraries/knowledge-engine](../libraries/knowledge-engine/README.md) |
-| 6 | Enterprise Tool Registry | [libraries/tool-registry](../libraries/tool-registry/README.md) |
-| 7 | Agent Runtime | [libraries/agent-runtime](../libraries/agent-runtime/README.md) |
-| 8 | API Foundation | [libraries/api-foundation](../libraries/api-foundation/README.md) |
-| 9 | PostgreSQL Toolkit | [libraries/postgres-toolkit](../libraries/postgres-toolkit/README.md) |
-| 10 | AWS Infrastructure Modules | [infrastructure/terraform](../infrastructure/terraform/README.md) |
-| 11 | Data Pipeline Toolkit | [data](../data/README.md) |
-| 12 | Cross-industry Reference Applications | [examples](../examples/README.md) |
+| 5 | Redis and Lua Toolkit | [libraries/redis-toolkit](../libraries/redis-toolkit/README.md) |
+| 6 | Knowledge Engine | [libraries/knowledge-engine](../libraries/knowledge-engine/README.md) |
+| 7 | Enterprise Tool Registry | [libraries/tool-registry](../libraries/tool-registry/README.md) |
+| 8 | Agent Runtime | [libraries/agent-runtime](../libraries/agent-runtime/README.md) |
+| 9 | Enterprise Document Engine | [libraries/document-engine](../libraries/document-engine/README.md) |
+| 10 | API Foundation | [libraries/api-foundation](../libraries/api-foundation/README.md) |
+| 11 | PostgreSQL Toolkit | [libraries/postgres-toolkit](../libraries/postgres-toolkit/README.md) |
+| 12 | AWS Infrastructure Modules | [infrastructure/terraform](../infrastructure/terraform/README.md) |
+| 13 | Data Pipeline Toolkit | [data](../data/README.md) |
+| 14 | Cross-industry Reference Applications | [examples](../examples/README.md) |

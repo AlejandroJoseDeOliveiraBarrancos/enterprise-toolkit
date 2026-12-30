@@ -2,7 +2,7 @@
 
 Turns existing business functionality into typed, auditable tools that agents can use safely, directly from Python or through MCP.
 
-**Project 6** · Status: planned, not implemented · [Schedule](../../docs/roadmap/README.md)
+**Project 7** · Status: planned, not implemented · [Schedule](../../docs/roadmap/README.md)
 
 ## When to use it
 
@@ -39,6 +39,8 @@ flowchart TB
 - Error normalization
 - Execution auditing
 - MCP server exposure
+
+**Optional:** idempotency keys that stop a repeated request from running a tool twice at once, through [`redis-toolkit`](../redis-toolkit/README.md).
 
 ## Acceptance criteria
 

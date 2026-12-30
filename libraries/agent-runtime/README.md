@@ -2,7 +2,7 @@
 
 A thin, reusable layer around LangGraph for reliable enterprise agent execution.
 
-**Project 7** · Status: planned, not implemented · [Schedule](../../docs/roadmap/README.md)
+**Project 8** · Status: planned, not implemented · [Schedule](../../docs/roadmap/README.md)
 
 ## When to use it
 
@@ -45,6 +45,8 @@ Approval comes before execution, because a restricted operation must not run unt
 - Failure and cancellation handling
 
 **After the MVP:** cost budgets. These belong to the component's overall scope but not to the project's MVP feature list.
+
+**Optional:** execution and token budgets shared between concurrent agents, through [`redis-toolkit`](../redis-toolkit/README.md).
 
 ## Acceptance criteria
 

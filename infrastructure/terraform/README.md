@@ -2,7 +2,7 @@
 
 Standardized, configurable Terraform modules for deploying the toolkit and the services that consume it to AWS.
 
-**Project 10** · Status: planned, not implemented · [Schedule](../../docs/roadmap/README.md)
+**Project 12** · Status: planned, not implemented · [Schedule](../../docs/roadmap/README.md)
 
 ## When to use it
 

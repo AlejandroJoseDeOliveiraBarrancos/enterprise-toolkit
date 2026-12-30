@@ -33,6 +33,8 @@ flowchart LR
 - Token usage and cost tracking
 - Prompt version metadata
 
+**Optional:** concurrent resource quotas shared between processes, through [`redis-toolkit`](../redis-toolkit/README.md).
+
 ## Acceptance criteria
 
 - [ ] One application can switch between two model providers through configuration.
