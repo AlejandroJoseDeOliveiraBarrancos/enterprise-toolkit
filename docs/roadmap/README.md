@@ -46,6 +46,10 @@ Based on the 106-hour midpoint, rounded up:
 
 The phase calendar uses 16 weeks at 6–8 hours per week.
 
+## Parallel track: Agency
+
+[Agency](../../agency/README.md#build-order), the AI engineering team that helps build the toolkit, develops alongside these projects. It has its own stages and is not included in the 12 projects or the hour estimates.
+
 ## Dependency graph
 
 The order avoids unnecessary foundational work before capabilities with high professional value are delivered. Arrows are **recommended development dependencies**, not mandatory package dependencies. Runtime coupling should stay as low as possible.

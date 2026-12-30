@@ -29,6 +29,7 @@ Supporting areas:
 | [Templates](templates/README.md) | Starting points for new services and pipelines |
 | [Benchmarks](benchmarks/README.md) | Reproducible performance and quality measurements |
 | [BDD scenarios](bdd/README.md) | Executable behavior scenarios, including those that span packages |
+| [Agency](agency/README.md) | The AI engineering team that helps build this repository: skills, guardrails, hooks and evals |
 | [Documentation](docs/README.md) | Architecture, standards, roadmap and decisions |
 
 ## Where to start

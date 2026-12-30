@@ -1,0 +1,11 @@
+{
+  "name": "enterprise-toolkit",
+  "owner": { "name": "Enterprise Toolkit" },
+  "plugins": [
+    {
+      "name": "agency",
+      "source": "./",
+      "description": "Skills, guardrails and hooks for AI-driven development of the Enterprise Toolkit"
+    }
+  ]
+}

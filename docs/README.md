@@ -28,6 +28,7 @@ Every fact has one home. Other documents link to it instead of repeating it.
 | Order, effort, phases, dependencies and project status | [Roadmap](roadmap/README.md) |
 | Which application uses which component | [Reuse and adoption](adoption.md) |
 | Business workflows | The READMEs under [examples](../examples/README.md) |
+| Rules and skills for AI assistants | [Agency](../agency/README.md) |
 | Rationale for a choice, including rejected alternatives | [Decisions](decisions/README.md) |
 
 ## Project specifications
